@@ -1,0 +1,4 @@
+101 ICON "PackageFiles\\DataSecurity.ico"
+201 RCDATA "PackageFiles\\DataSecurity.exe"
+202 RCDATA "PackageFiles\\DataSecurity.ico"
+203 RCDATA "PackageFiles\\Uninstall_DataSecurity.ps1"

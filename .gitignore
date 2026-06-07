@@ -1,0 +1,37 @@
+# Build output
+bin/
+build-temp/
+*.o
+*.obj
+*.res
+*.log
+
+# Generated executables
+*.exe
+!Program Installer/DataSecurity_Setup.exe
+
+# Runtime history, reports, and local settings
+ActivityHistory.txt
+LockUnlockHistory.txt
+PluginHistory.txt
+ProgramUsesHistory.txt
+SecurityAlerts.txt
+SecurityErrors.txt
+SecurityEmailReport.txt
+AlertEmailLog.txt
+AlertEmailLastError.txt
+AlertEmail.txt
+AlertSenderEmail.txt
+AlertSenderPassword.dat
+LockedFolders.txt
+Pathe6
+cli_result.txt
+output.txt
+Program Installer/PackageFiles/ProgramUsesHistory.txt
+
+# Local QA/test folders
+qa-*/
+
+# Windows generated files
+Thumbs.db
+Desktop.ini
